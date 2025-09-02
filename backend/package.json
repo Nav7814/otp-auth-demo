@@ -1,0 +1,10 @@
+{
+  "name": "otp-backend",
+  "version": "1.0.0",
+  "main": "handler.js",
+  "license": "MIT",
+  "dependencies": {
+    "aws-sdk": "^2.1360.0",
+    "uuid": "^9.0.0"
+  }
+}
